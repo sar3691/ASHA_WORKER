@@ -1,0 +1,8 @@
+{
+  "name": "ASHA Care",
+  "description": "A comprehensive health management application for ASHA community health workers to track and assist mothers and children through pregnancy and early childhood, featuring offline capabilities and AI-powered risk assessment.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
